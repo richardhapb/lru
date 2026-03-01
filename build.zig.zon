@@ -1,0 +1,7 @@
+.{
+    .name = .rlu,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.16.0-dev.2676+4e2cec265",
+    .paths = .{""},
+    .fingerprint = 0x4113c4343d7ff07d,
+}
